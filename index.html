@@ -10,12 +10,13 @@
 <meta property="og:description" content="Caixes de fusta fetes a mida i gravades amb làser a Barcelona.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="assets/images/box-dulces.jpg">
-<link rel="icon" href="assets/images/logo-lasercraft.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="icon" type="image/jpeg" href="assets/images/logo-lasercraft.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Laser Craft BCN","description":"Caixes de fusta personalitzades i gravades amb làser a Barcelona.","telephone":"+34600536146","areaServed":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Laser Craft BCN","description":"Caixes de fusta personalitzades i gravades amb làser a Barcelona.","telephone":"+34600536146","email":"denisxe1977@gmail.com","areaServed":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}
 </script>
 <script>document.documentElement.classList.add('js');</script>
 <style>
@@ -741,7 +742,7 @@
   const CONTACT = {
     whatsapp: "34600536146",
     instagram: "",
-    email: ""
+    email: "denisxe1977@gmail.com"
   };
 
   const T = {
@@ -835,6 +836,7 @@
       "contact.instagram": "Instagram",
       "contact.email": "Correu",
       "contact.pending": "Contacte pendent de configurar.",
+      "contact.waText": "Hola! Us escric des del web de Laser Craft BCN. M'agradaria fer una consulta sobre una caixa de fusta gravada.",
       "contact.coords": "Barcelona · Catalunya",
       "contact.response": "Resposta personal",
       "footer.navAria": "Peu",
@@ -931,6 +933,7 @@
       "contact.instagram": "Instagram",
       "contact.email": "Correo",
       "contact.pending": "Contacto pendiente de configurar.",
+      "contact.waText": "¡Hola! Os escribo desde la web de Laser Craft BCN. Me gustaría hacer una consulta sobre una caja de madera grabada.",
       "contact.coords": "Barcelona · Cataluña",
       "contact.response": "Respuesta personal",
       "footer.navAria": "Pie",
@@ -1027,6 +1030,7 @@
       "contact.instagram": "Instagram",
       "contact.email": "Email",
       "contact.pending": "Contact details to be configured.",
+      "contact.waText": "Hi! I'm writing from the Laser Craft BCN website. I'd like to ask about an engraved wooden box.",
       "contact.coords": "Barcelona · Catalonia",
       "contact.response": "A personal reply",
       "footer.navAria": "Footer",
@@ -1108,7 +1112,10 @@
   function contactUrl(type){
     const value = (CONTACT[type] || "").trim();
     if(!value) return "";
-    if(type === "whatsapp") return "https://wa.me/" + value.replace(/\D/g, "");
+    if(type === "whatsapp"){
+      const msg = (T[currentLang] && T[currentLang]["contact.waText"]) || "";
+      return "https://wa.me/" + value.replace(/\D/g, "") + (msg ? "?text=" + encodeURIComponent(msg) : "");
+    }
     if(type === "instagram") return "https://instagram.com/" + value.replace(/^@/, "");
     if(type === "email") return "mailto:" + value;
     return "";
