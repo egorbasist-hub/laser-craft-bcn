@@ -64,6 +64,12 @@ const CONTACT = {
 
 ## Публикация
 
+Сайт опубликован на GitHub Pages:
+**https://egorbasist-hub.github.io/laser-craft-bcn/**
+
+Изменения в `index.html` и `assets/` автоматически публикуются раз в минуту
+(служба `Laser Craft BCN auto-publish`). Отдельный git-клиент боту не нужен.
+
 Сайт полностью статический:
 - **Netlify Drop** — перетащить папку `laser-craft-bcn` на https://app.netlify.com/drop;
 - **Cloudflare Pages** — загрузить папку;
