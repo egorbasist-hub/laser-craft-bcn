@@ -1,0 +1,1168 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser Craft BCN — Caixes de fusta gravades a làser a Barcelona</title>
+<meta name="description" content="Caixes de fusta fetes a mida i gravades amb làser a Barcelona. Regals personalitzats, caixes temàtiques i encàrrecs per a empreses.">
+<meta name="theme-color" content="#0B0C0D">
+<meta property="og:title" content="Laser Craft BCN — Caixes de fusta gravades a làser">
+<meta property="og:description" content="Caixes de fusta fetes a mida i gravades amb làser a Barcelona.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/images/box-dulces.jpg">
+<link rel="icon" href="assets/images/logo-lasercraft.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Laser Craft BCN","description":"Caixes de fusta personalitzades i gravades amb làser a Barcelona.","telephone":"+34600536146","areaServed":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}
+</script>
+<script>document.documentElement.classList.add('js');</script>
+<style>
+  :root{
+    --bg:#0B0C0D;
+    --bg2:#121416;
+    --panel:#171A1C;
+    --panel2:#1D2023;
+    --ink:#F2EFE9;
+    --muted:#A39C91;
+    --dim:#8C857B;
+    --cyan:#5BE7FF;
+    --cyan-soft:rgba(91,231,255,.18);
+    --wood:#C8945A;
+    --line:rgba(242,239,233,.14);
+    --line-soft:rgba(242,239,233,.08);
+    --sans:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+    --mono:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+    --header-h:82px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--sans);font-size:16px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.028;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+    mix-blend-mode:screen;
+  }
+  body.menu-open{overflow:hidden}
+  ::selection{background:var(--cyan);color:#061012}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button{font:inherit;color:inherit}
+  p{margin:0}
+  h1,h2,h3{font-weight:500;margin:0}
+  .wrap{width:min(1280px,calc(100% - 48px));margin-inline:auto}
+  section[id],main[id]{scroll-margin-top:calc(var(--header-h) + 22px)}
+  .skip{
+    position:absolute;left:16px;top:-80px;z-index:300;
+    background:var(--cyan);color:#061012;padding:12px 16px;
+    text-decoration:none;font-family:var(--mono);font-size:.7rem;
+  }
+  .skip:focus{top:16px}
+  :focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+  .eyebrow{
+    margin:0 0 18px;font-family:var(--mono);font-size:.62rem;line-height:1.3;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);
+    display:flex;align-items:center;gap:10px;
+  }
+  .eyebrow::before{content:"";width:22px;height:1px;background:var(--cyan);display:inline-block}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:12px;
+    min-height:46px;padding:13px 20px;border:1px solid var(--cyan);border-radius:2px;
+    background:var(--cyan);color:#061012;text-decoration:none;cursor:pointer;
+    font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
+    transition:background .25s ease,border-color .25s ease,color .25s ease;
+  }
+  .btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
+  .btn-outline:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+  .btn-small{min-height:38px;padding:9px 14px;font-size:.6rem}
+  .text-link{
+    display:inline-flex;align-items:center;gap:9px;text-decoration:none;
+    font-family:var(--mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:4px;
+  }
+  .text-link span{color:var(--cyan);font-size:.95rem;line-height:1;transition:transform .25s ease}
+  .text-link:hover span{transform:translate(3px,-3px)}
+
+  /* Header */
+  .site-header{
+    position:sticky;top:0;z-index:60;background:rgba(11,12,13,.94);
+    border-bottom:1px solid transparent;backdrop-filter:blur(12px);
+    transition:border-color .3s ease;
+  }
+  .site-header.is-scrolled{border-bottom-color:var(--line)}
+  .header-inner{min-height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0}
+  .logo-badge{
+    width:44px;height:44px;border-radius:50%;object-fit:cover;
+    border:1px solid rgba(91,231,255,.55);box-shadow:0 0 20px rgba(91,231,255,.14);
+    background:#000;
+  }
+  .wordmark{display:flex;flex-direction:column;gap:4px;line-height:1;font-size:.92rem;letter-spacing:.035em;font-weight:700}
+  .wordmark span{color:var(--cyan)}
+  .wordmark small{font-family:var(--mono);font-size:.48rem;font-weight:400;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .nav{display:flex;align-items:center;gap:26px}
+  .nav a{
+    position:relative;padding:8px 0;text-decoration:none;
+    font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  }
+  .nav a::after{
+    content:"";position:absolute;left:0;bottom:2px;width:100%;height:1px;background:var(--cyan);
+    transform:scaleX(0);transform-origin:right;transition:transform .3s cubic-bezier(.22,1,.36,1);
+  }
+  .nav a:hover{color:var(--ink)}
+  .nav a:hover::after{transform:scaleX(1);transform-origin:left}
+  .header-actions{display:flex;align-items:center;gap:15px}
+  .lang-switch{display:flex;align-items:center;gap:1px}
+  .lang-switch button{
+    border:0;background:none;padding:6px 4px;cursor:pointer;
+    font-family:var(--mono);font-size:.56rem;letter-spacing:.05em;color:var(--dim);
+    border-bottom:1px solid transparent;
+  }
+  .lang-switch button.is-active{color:var(--cyan);border-bottom-color:var(--cyan)}
+  .menu-toggle{
+    display:none;width:44px;height:44px;padding:0;cursor:pointer;border:1px solid var(--line);
+    background:transparent;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+  }
+  .menu-toggle span{display:block;width:18px;height:1px;background:var(--ink);transition:transform .3s ease,opacity .3s ease}
+  .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* Hero */
+  .hero{position:relative;padding:clamp(34px,5vw,64px) 0 0;overflow:clip;border-bottom:1px solid var(--line)}
+  .hero::before{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.45;
+    background-image:linear-gradient(rgba(242,239,233,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(242,239,233,.055) 1px,transparent 1px);
+    background-size:80px 80px;
+    mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.4) 62%,transparent 100%);
+  }
+  .hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(32px,5vw,72px);align-items:start}
+  .hero-kicker{
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    padding-bottom:13px;border-bottom:1px solid var(--line);margin-bottom:34px;
+    font-family:var(--mono);font-size:.56rem;line-height:1.3;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);
+  }
+  .hero-kicker .coords{color:var(--dim);white-space:nowrap}
+  .hero h1{
+    max-width:11ch;font-size:clamp(3.25rem,7.6vw,7.3rem);line-height:.9;
+    letter-spacing:-.06em;font-weight:500;text-wrap:balance;
+  }
+  .hero h1 .accent{color:var(--cyan)}
+  .hero .lead{max-width:44ch;margin-top:26px;color:var(--muted);font-size:clamp(1rem,1.4vw,1.16rem);line-height:1.65}
+  .hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 22px;margin-top:32px}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:46px;font-family:var(--mono);font-size:.55rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .hero-meta span::before{content:"+";color:var(--cyan);margin-right:7px}
+  .hero-visual{position:relative;margin:0}
+  .hero-frame{position:relative;padding:9px;border:1px solid var(--line);background:var(--panel)}
+  .hero-frame::before,.hero-frame::after{content:"";position:absolute;width:22px;height:22px;border-color:var(--cyan);border-style:solid;pointer-events:none}
+  .hero-frame::before{top:-1px;left:-1px;border-width:1px 0 0 1px}
+  .hero-frame::after{right:-1px;bottom:-1px;border-width:0 1px 1px 0}
+  .hero-frame img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--panel2)}
+  .hero-chip{
+    position:absolute;top:20px;left:20px;padding:7px 9px;background:rgba(11,12,13,.82);
+    border:1px solid rgba(91,231,255,.45);color:var(--cyan);
+    font-family:var(--mono);font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;
+  }
+  .hero-stamp{
+    position:absolute;right:20px;bottom:20px;width:64px;height:64px;border:1px solid rgba(242,239,233,.65);
+    border-radius:50%;display:grid;place-items:center;text-align:center;background:rgba(11,12,13,.38);
+    font-family:var(--mono);font-size:.45rem;line-height:1.25;letter-spacing:.09em;text-transform:uppercase;color:var(--ink);
+  }
+  .hero-visual figcaption{display:flex;justify-content:space-between;gap:16px;margin-top:11px;font-family:var(--mono);font-size:.54rem;letter-spacing:.07em;text-transform:uppercase;color:var(--dim)}
+  .hero-foot{
+    position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;
+    margin-top:clamp(30px,4vw,48px);padding:16px 0;border-top:1px solid var(--line);
+    font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);
+  }
+  .hero-foot strong{color:var(--cyan);font-weight:400}
+
+  /* Ticker */
+  .ticker{border-top:0;border-bottom:1px solid var(--line);background:#08090A;overflow:hidden;padding:11px 0}
+  .ticker-track{display:flex;width:max-content;animation:ticker 42s linear infinite}
+  .ticker-track:hover{animation-play-state:paused}
+  .ticker-group{display:flex;align-items:center;flex-shrink:0;gap:30px;padding-right:30px;font-family:var(--mono);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan);white-space:nowrap}
+  @keyframes ticker{to{transform:translateX(-50%)}}
+
+  /* Sections */
+  .section{padding:clamp(70px,9vw,120px) 0}
+  .section-head{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:end;margin-bottom:clamp(36px,5vw,58px)}
+  .section-title{max-width:12ch;font-size:clamp(2.4rem,4.8vw,4.7rem);line-height:.98;letter-spacing:-.045em;font-weight:500;text-wrap:balance}
+  .section-intro{max-width:48ch;justify-self:end;color:var(--muted);line-height:1.7}
+
+  /* Boxes */
+  .boxes-grid{display:grid;grid-template-columns:1.15fr .925fr .925fr;gap:22px;align-items:start}
+  .box-card{border:1px solid var(--line);background:var(--panel);transition:border-color .3s ease,transform .3s ease}
+  .box-card:hover{border-color:rgba(91,231,255,.62);transform:translateY(-4px)}
+  .box-card:nth-child(2){margin-top:48px}
+  .box-card:nth-child(3){margin-top:96px}
+  .box-media{position:relative;display:block;overflow:hidden;border-bottom:1px solid var(--line);background:var(--panel2)}
+  .box-media img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .9s cubic-bezier(.22,1,.36,1)}
+  .box-card:nth-child(2) .box-media img{aspect-ratio:1/1}
+  .box-card:hover .box-media img{transform:scale(1.035)}
+  .box-tag{
+    position:absolute;top:12px;left:12px;padding:6px 8px;background:rgba(11,12,13,.8);
+    border:1px solid var(--line);color:var(--cyan);font-family:var(--mono);font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;
+  }
+  .box-index{
+    position:absolute;right:12px;bottom:12px;padding:4px 6px;background:rgba(11,12,13,.72);
+    font-family:var(--mono);font-size:.54rem;letter-spacing:.08em;color:var(--ink);
+  }
+  .box-body{padding:18px 17px 16px}
+  .box-type{font-family:var(--mono);font-size:.54rem;letter-spacing:.11em;text-transform:uppercase;color:var(--dim);margin-bottom:7px}
+  .box-body h3{font-size:clamp(1.35rem,1.8vw,1.7rem);line-height:1.08;letter-spacing:-.025em;margin-bottom:9px}
+  .box-desc{color:var(--muted);font-size:.89rem;line-height:1.6;min-height:4.8em}
+  .box-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;padding-top:11px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:.53rem;letter-spacing:.05em;text-transform:uppercase;color:var(--dim)}
+  .box-foot a{color:var(--cyan);text-decoration:none;white-space:nowrap}
+  .boxes-foot{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:clamp(44px,6vw,70px);padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
+  .boxes-foot p{max-width:56ch}
+
+  /* Process */
+  .process{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .process-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(34px,6vw,78px);align-items:start}
+  .process-media{position:sticky;top:calc(var(--header-h) + 26px)}
+  .process-main{padding:8px;border:1px solid var(--line);background:var(--panel)}
+  .process-main img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+  .process-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .process-thumb{margin:0;padding:6px;border:1px solid var(--line);background:var(--panel)}
+  .process-thumb img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+  .process-thumb figcaption{display:block;margin-top:7px;font-family:var(--mono);font-size:.48rem;line-height:1.35;letter-spacing:.06em;text-transform:uppercase;color:var(--dim)}
+  .process-copy h2{max-width:11ch;font-size:clamp(2.4rem,4.7vw,4.6rem);line-height:.98;letter-spacing:-.045em}
+  .process-copy > p:not(.eyebrow){max-width:48ch;margin-top:24px;color:var(--muted);line-height:1.7}
+  .process-copy > p + p{margin-top:13px}
+  .process-steps{list-style:none;margin:36px 0 0;padding:0}
+  .process-steps li{display:grid;grid-template-columns:44px 1fr;gap:15px;padding:17px 0;border-top:1px solid var(--line)}
+  .process-steps li:last-child{border-bottom:1px solid var(--line)}
+  .step-num{font-family:var(--mono);font-size:.64rem;color:var(--cyan);padding-top:3px}
+  .process-steps h3{font-size:.94rem;font-weight:600;margin-bottom:3px}
+  .process-steps p{color:var(--muted);font-size:.87rem;line-height:1.55}
+
+  /* Custom */
+  .custom{padding:clamp(70px,9vw,120px) 0}
+  .custom-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,80px);align-items:center}
+  .custom h2{max-width:11ch;font-size:clamp(2.4rem,4.7vw,4.6rem);line-height:.98;letter-spacing:-.045em}
+  .custom-copy > p:not(.eyebrow){max-width:43ch;margin-top:24px;color:var(--muted);line-height:1.7}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 30px}
+  .tags span{padding:8px 10px;border:1px solid var(--line);font-family:var(--mono);font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .custom-visual{position:relative;margin:0;padding:9px;border:1px solid var(--line);background:var(--panel)}
+  .custom-visual img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+  .custom-label{
+    position:absolute;left:20px;bottom:20px;padding:7px 9px;background:rgba(11,12,13,.8);
+    border:1px solid rgba(91,231,255,.4);color:var(--cyan);
+    font-family:var(--mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;
+  }
+
+  /* Photo grade */
+  .hero-frame img,
+  .box-media img,
+  .process-main img,
+  .process-thumb img,
+  .custom-visual img{
+    filter:brightness(.93) contrast(1.09) saturate(.9) sepia(.13) hue-rotate(-4deg);
+  }
+  .media-veil{
+    position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden;
+    background:
+      radial-gradient(125% 95% at 50% 42%,rgba(7,8,9,0) 55%,rgba(7,8,9,.46) 100%),
+      linear-gradient(to bottom,rgba(200,148,90,.05),rgba(200,148,90,0) 32%,rgba(7,8,9,.12));
+  }
+  .hero-media{position:relative;display:block;overflow:hidden}
+  .process-main .media-veil{inset:8px}
+  .custom-visual .media-veil{inset:9px}
+  .thumb-frame{position:relative;display:block;overflow:hidden}
+  .hero-chip,.hero-stamp,.box-tag,.box-index,.custom-label{z-index:2}
+
+  /* B2B */
+  .b2b{padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#08090A}
+  .b2b-inner{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center}
+  .b2b-logo{width:86px;height:86px;border-radius:50%;object-fit:cover;border:1px solid rgba(91,231,255,.45);background:#000}
+  .b2b .eyebrow{margin-bottom:8px}
+  .b2b h2{font-size:clamp(1.45rem,2.3vw,2rem);line-height:1.1;letter-spacing:-.025em}
+  .b2b p{margin-top:7px;color:var(--muted);font-size:.88rem;line-height:1.55;max-width:58ch}
+
+  /* Contact */
+  .contact{background:var(--bg2);border-top:1px solid var(--line);padding:clamp(72px,9vw,120px) 0 34px}
+  .contact-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(36px,7vw,96px);align-items:end}
+  .contact h2{max-width:10ch;font-size:clamp(2.7rem,5.8vw,5.6rem);line-height:.96;letter-spacing:-.05em}
+  .contact-copy > p:not(.eyebrow){max-width:42ch;margin-top:23px;color:var(--muted);line-height:1.7}
+  .contact-phone-label{margin-top:28px;font-family:var(--mono);font-size:.54rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+  .contact-phone{display:inline-block;margin-top:5px;color:var(--cyan);font-size:clamp(1.45rem,2.8vw,2.35rem);line-height:1.1;letter-spacing:-.02em;text-decoration:none;font-weight:500}
+  .contact-phone:hover{color:var(--ink)}
+  .contact-links{display:flex;flex-direction:column}
+  .contact-links a{
+    display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;
+    border-top:1px solid var(--line);text-decoration:none;font-size:1.05rem;
+    transition:color .25s ease,padding .25s ease;
+  }
+  .contact-links a:last-child{border-bottom:1px solid var(--line)}
+  .contact-links a:hover{color:var(--cyan);padding-left:7px}
+  .contact-links a span:last-child{font-family:var(--mono);font-size:.8rem;color:var(--cyan)}
+  .contact-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:clamp(46px,7vw,76px);padding-top:16px;border-top:1px solid var(--line);font-family:var(--mono);font-size:.55rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+
+  /* Footer */
+  .site-footer{background:#070809;padding:40px 0 22px;color:var(--muted)}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr auto;gap:36px;align-items:start}
+  .footer-brand{display:flex;align-items:center;gap:12px}
+  .footer-brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid rgba(91,231,255,.45)}
+  .footer-brand strong{display:block;color:var(--ink);font-size:1rem;letter-spacing:.03em}
+  .footer-brand small{display:block;margin-top:4px;font-family:var(--mono);font-size:.48rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+  .footer-nav{display:flex;flex-direction:column;gap:8px}
+  .footer-nav a{font-family:var(--mono);font-size:.57rem;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+  .footer-nav a:hover{color:var(--cyan)}
+  .footer-lang{display:flex;gap:5px}
+  .footer-lang button{border:0;background:none;padding:4px;cursor:pointer;font-family:var(--mono);font-size:.56rem;color:var(--dim);border-bottom:1px solid transparent}
+  .footer-lang button.is-active{color:var(--cyan);border-bottom-color:var(--cyan)}
+  .footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:34px;padding-top:14px;border-top:1px solid var(--line-soft);font-family:var(--mono);font-size:.5rem;letter-spacing:.07em;text-transform:uppercase;color:#5E5A54}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:22px;z-index:10000;max-width:calc(100vw - 40px);
+    padding:12px 16px;background:var(--ink);color:var(--bg);border:1px solid var(--line);
+    font-family:var(--mono);font-size:.68rem;line-height:1.4;text-align:center;
+    opacity:0;pointer-events:none;transform:translate(-50%,16px);
+    transition:opacity .3s ease,transform .3s ease;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* Reveal */
+  .js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+  .js [data-reveal].is-visible{opacity:1;transform:none}
+  .box-card:nth-child(2){transition-delay:.07s}
+  .box-card:nth-child(3){transition-delay:.14s}
+
+  /* Motion */
+  .hero-media img{animation:heroBreath 26s ease-in-out infinite alternate}
+  @keyframes heroBreath{from{transform:scale(1)}to{transform:scale(1.045)}}
+  .media-veil::before{
+    content:"";position:absolute;top:-20%;bottom:-20%;left:-30%;width:34%;
+    background:linear-gradient(90deg,rgba(91,231,255,0) 0%,rgba(91,231,255,.16) 45%,rgba(255,255,255,.2) 50%,rgba(91,231,255,.16) 55%,rgba(91,231,255,0) 100%);
+    opacity:0;transform:translateX(-120%) skewX(-12deg);pointer-events:none;
+  }
+  @keyframes beamSweep{
+    0%{transform:translateX(-120%) skewX(-12deg);opacity:0}
+    12%{opacity:1}
+    88%{opacity:1}
+    100%{transform:translateX(400%) skewX(-12deg);opacity:0}
+  }
+  .hero-frame .media-veil::before{animation:beamSweep 2.4s cubic-bezier(.4,.1,.4,.9) 1.2s 1 both}
+  .box-card:hover .media-veil::before,
+  .box-card:focus-within .media-veil::before,
+  .process-thumb:hover .media-veil::before,
+  .custom-visual:hover .media-veil::before{animation:beamSweep .85s ease-out 1}
+
+  .js .process-steps li,
+  .js .contact-links a,
+  .js .tags span{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1),color .25s ease,padding .25s ease}
+  .js .process-copy.is-visible .process-steps li,
+  .js .contact-links.is-visible a,
+  .js .custom-copy.is-visible .tags span{opacity:1;transform:none}
+  .js .process-copy.is-visible .process-steps li:nth-child(1){transition-delay:.12s}
+  .js .process-copy.is-visible .process-steps li:nth-child(2){transition-delay:.2s}
+  .js .process-copy.is-visible .process-steps li:nth-child(3){transition-delay:.28s}
+  .js .contact-links.is-visible a:nth-child(1){transition-delay:.06s}
+  .js .contact-links.is-visible a:nth-child(2){transition-delay:.13s}
+  .js .contact-links.is-visible a:nth-child(3){transition-delay:.2s}
+  .js .custom-copy.is-visible .tags span:nth-child(1){transition-delay:.04s}
+  .js .custom-copy.is-visible .tags span:nth-child(2){transition-delay:.09s}
+  .js .custom-copy.is-visible .tags span:nth-child(3){transition-delay:.14s}
+  .js .custom-copy.is-visible .tags span:nth-child(4){transition-delay:.19s}
+
+  .btn{transition:background .25s ease,border-color .25s ease,color .25s ease,transform .25s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn:active{transform:none}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .js [data-reveal]{opacity:1;transform:none;transition:none}
+    .ticker-track{animation:none}
+    .hero-media img,.media-veil::before{animation:none!important}
+    .js .process-steps li,.js .contact-links a,.js .tags span{opacity:1;transform:none;transition:none}
+    *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  }
+
+  @media (max-width:1050px){
+    .nav{gap:18px}
+    .hero h1{font-size:clamp(3.1rem,7.4vw,6.2rem)}
+    .boxes-grid{grid-template-columns:1fr 1fr;gap:20px}
+    .box-card:nth-child(2){margin-top:36px}
+    .box-card:nth-child(3){grid-column:1/-1;margin-top:0}
+    .box-card:nth-child(3) .box-media img{aspect-ratio:16/9}
+    .box-card:nth-child(3) .box-desc{min-height:0}
+  }
+
+  @media (max-width:1000px){
+    :root{--header-h:72px}
+    .nav{
+      position:fixed;top:var(--header-h);left:0;right:0;z-index:59;display:none;
+      flex-direction:column;align-items:flex-start;gap:0;background:var(--bg);
+      border-bottom:1px solid var(--line);padding:8px 24px 22px;
+      box-shadow:0 24px 40px rgba(0,0,0,.35);max-height:calc(100vh - var(--header-h));overflow-y:auto;
+    }
+    .nav.is-open{display:flex}
+    .nav a{width:100%;padding:14px 0;border-bottom:1px solid var(--line);font-size:.7rem}
+    .nav a:last-child{border-bottom:0}
+    .menu-toggle{display:flex}
+    .header-actions .btn-small{display:none}
+    .hero-grid,.process-grid,.custom-grid,.contact-grid,.section-head{grid-template-columns:1fr}
+    .section-intro{justify-self:start}
+    .hero-visual{max-width:620px}
+    .process-media{position:static}
+    .b2b-inner{grid-template-columns:auto 1fr}
+    .b2b .btn{grid-column:2;justify-self:start}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .footer-lang{grid-column:1/-1}
+  }
+
+  @media (max-width:660px){
+    .wrap{width:calc(100% - 40px)}
+    .header-inner{gap:10px}
+    .logo-badge{width:38px;height:38px}
+    .wordmark{font-size:.82rem}
+    .wordmark small{font-size:.42rem}
+    .lang-switch button{font-size:.52rem}
+    .hero{padding-top:24px}
+    .hero-kicker{font-size:.5rem;margin-bottom:26px}
+    .hero-kicker .coords{display:none}
+    .hero h1{font-size:clamp(3rem,15vw,4.5rem)}
+    .hero .lead{margin-top:20px}
+    .hero-actions{margin-top:26px}
+    .hero-meta{margin-top:32px;gap:8px 15px;font-size:.5rem}
+    .hero-chip{top:14px;left:14px;font-size:.46rem}
+    .hero-stamp{right:14px;bottom:14px;width:54px;height:54px;font-size:.4rem}
+    .hero-visual figcaption{font-size:.49rem}
+    .hero-foot{flex-direction:column;align-items:flex-start;gap:7px}
+    .boxes-grid{grid-template-columns:1fr;gap:34px}
+    .box-card:nth-child(2){margin-top:0}
+    .box-card:nth-child(3){grid-column:auto}
+    .box-card:nth-child(3) .box-media img{aspect-ratio:4/5}
+    .box-desc{min-height:0}
+    .boxes-foot{flex-direction:column;align-items:flex-start;gap:10px}
+    .process-thumbs{grid-template-columns:1fr 1fr}
+    .b2b-inner{grid-template-columns:1fr;gap:18px}
+    .b2b-logo{width:70px;height:70px}
+    .b2b .btn{grid-column:auto}
+    .contact-links a{padding:15px 0;font-size:.98rem}
+    .contact-foot{flex-direction:column;align-items:flex-start;gap:7px}
+    .footer-grid{grid-template-columns:1fr;gap:24px}
+    .footer-lang{grid-column:auto}
+    .footer-bottom{flex-direction:column;align-items:flex-start;gap:7px}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Salta al contingut</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Laser Craft BCN — inici" data-i18n-aria-label="brand.aria">
+      <img class="logo-badge" src="assets/images/logo-lasercraft.jpg" alt="Laser Craft BCN">
+      <span class="wordmark">
+        LASER CRAFT <span>BCN</span>
+        <small data-i18n="brand.tag">Caixes de fusta · Barcelona</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Principal" data-i18n-aria-label="nav.aria">
+      <a href="#collection" data-i18n="nav.boxes">Caixes</a>
+      <a href="#process" data-i18n="nav.process">Procés</a>
+      <a href="#custom" data-i18n="nav.custom">A mida</a>
+      <a href="#contact" data-i18n="nav.contact">Contacte</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label">
+        <button type="button" data-lang="ca" aria-pressed="true" title="Català">CA</button>
+        <button type="button" data-lang="es" aria-pressed="false" title="Español">ES</button>
+        <button type="button" data-lang="en" aria-pressed="false" title="English">EN</button>
+      </div>
+      <a class="btn btn-small" href="#contact" data-contact="whatsapp" data-i18n="nav.cta">Encàrrec</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="hero-kicker">
+          <span data-i18n="hero.eyebrow">Taller de gravat làser · Barcelona</span>
+          <span class="coords">41.3874° N · 2.1686° E</span>
+        </div>
+        <h1 data-i18n-html="hero.title">Fusta gravada <span class="accent">amb llum.</span></h1>
+        <p class="lead" data-i18n="hero.lead">Caixes de fusta fetes a mida, gravades amb làser i acabades a mà. Per regalar, guardar i recordar.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#collection" data-i18n="hero.cta1">Veure les caixes</a>
+          <a class="text-link" href="#custom"><span data-i18n="hero.cta2">Encàrrec a mida</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-meta">
+          <span data-i18n="hero.meta1">Gravat làser</span>
+          <span data-i18n="hero.meta2">Fusta massissa</span>
+          <span data-i18n="hero.meta3">Fet a Barcelona</span>
+        </div>
+      </div>
+
+      <figure class="hero-visual" data-reveal>
+        <div class="hero-frame">
+          <span class="hero-media">
+            <img src="assets/images/box-dulces.jpg" alt="Caixa de fusta Dulces Momentos amb gravat floral" width="960" height="1280" fetchpriority="high" data-i18n-alt="hero.alt">
+            <span class="media-veil" aria-hidden="true"></span>
+          </span>
+          <span class="hero-chip" data-i18n="hero.chip">01 / DULCES MOMENTOS</span>
+          <span class="hero-stamp" data-i18n="hero.badge">Fet a mà</span>
+        </div>
+        <figcaption>
+          <span data-i18n="hero.caption">Caixa Dulces Momentos · pi gravat</span>
+          <span>BCN / 2026</span>
+        </figcaption>
+      </figure>
+    </div>
+    <div class="wrap hero-foot">
+      <span><strong data-i18n="hero.meta1">Gravat làser</strong> / <span data-i18n="hero.meta2">Fusta massissa</span></span>
+      <span data-i18n="hero.foot">Caixes fetes una a una.</span>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <div class="ticker-group"><span data-i18n="ticker">CAIXES A MIDA · GRAVAT LÀSER · REGALS · EMPRESES · BARCELONA ·</span></div>
+      <div class="ticker-group"><span data-i18n="ticker">CAIXES A MIDA · GRAVAT LÀSER · REGALS · EMPRESES · BARCELONA ·</span></div>
+    </div>
+  </div>
+
+  <section class="section" id="collection">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <div>
+          <p class="eyebrow" data-i18n="collection.eyebrow">01 — La col·lecció</p>
+          <h2 class="section-title" data-i18n="collection.title">Caixes amb història</h2>
+        </div>
+        <p class="section-intro" data-i18n="collection.intro">Cada caixa es dissenya i es grava a partir d'una idea. Aquestes són algunes de les peces que han passat pel taller.</p>
+      </div>
+
+      <div class="boxes-grid">
+        <article class="box-card" data-reveal>
+          <a class="box-media" href="#contact" data-contact="whatsapp" aria-label="Preguntar per la caixa Dulces Momentos" data-i18n-aria-label="product1.aria">
+            <img src="assets/images/box-dulces-close.jpg" alt="Caixa de fusta Dulces Momentos amb gravat floral" loading="lazy" width="1164" height="1280" data-i18n-alt="product1.alt">
+            <span class="media-veil" aria-hidden="true"></span>
+            <span class="box-tag" data-i18n="product1.tag">Regal</span>
+            <span class="box-index">01</span>
+          </a>
+          <div class="box-body">
+            <p class="box-type" data-i18n="product1.type">Caixa de regal</p>
+            <h3 data-i18n="product1.name">Dulces Momentos</h3>
+            <p class="box-desc" data-i18n="product1.desc">Gravat floral, missatge personalitzat i interior buit per omplir de records.</p>
+            <div class="box-foot"><span data-i18n="product1.meta">Pi · gravat làser</span><a href="#contact" data-contact="whatsapp" data-i18n="product.cta">Consultar</a></div>
+          </div>
+        </article>
+
+        <article class="box-card" data-reveal>
+          <a class="box-media" href="#contact" data-contact="whatsapp" aria-label="Preguntar per la caixa Till the Death" data-i18n-aria-label="product2.aria">
+            <img src="assets/images/box-viking.jpg" alt="Caixa de fusta fosca amb runes i la inscripció Till the Death" loading="lazy" width="1066" height="1280" data-i18n-alt="product2.alt">
+            <span class="media-veil" aria-hidden="true"></span>
+            <span class="box-tag" data-i18n="product2.tag">A mida</span>
+            <span class="box-index">02</span>
+          </a>
+          <div class="box-body">
+            <p class="box-type" data-i18n="product2.type">Caixa temàtica</p>
+            <h3 data-i18n="product2.name">Till the Death</h3>
+            <p class="box-desc" data-i18n="product2.desc">Runes, acabat fosc i una frase que no deixa indiferent.</p>
+            <div class="box-foot"><span data-i18n="product2.meta">Fusta massissa · tint fosc</span><a href="#contact" data-contact="whatsapp" data-i18n="product.cta">Consultar</a></div>
+          </div>
+        </article>
+
+        <article class="box-card" data-reveal>
+          <a class="box-media" href="#contact" data-contact="whatsapp" aria-label="Preguntar per la caixa Kingdom" data-i18n-aria-label="product3.aria">
+            <img src="assets/images/box-kingdom.jpg" alt="Caixa de fusta fosca amb escut i la paraula Kingdom" loading="lazy" width="960" height="1280" data-i18n-alt="product3.alt">
+            <span class="media-veil" aria-hidden="true"></span>
+            <span class="box-tag" data-i18n="product3.tag">Encàrrec</span>
+            <span class="box-index">03</span>
+          </a>
+          <div class="box-body">
+            <p class="box-type" data-i18n="product3.type">Caixa heràldica</p>
+            <h3 data-i18n="product3.name">Kingdom</h3>
+            <p class="box-desc" data-i18n="product3.desc">Escut, banner i gravat pausat. Una peça per a un regal especial.</p>
+            <div class="box-foot"><span data-i18n="product3.meta">Fusta massissa · acabat fosc</span><a href="#contact" data-contact="whatsapp" data-i18n="product.cta">Consultar</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="boxes-foot" data-reveal>
+        <p data-i18n="collection.note">Totes les caixes es fan per encàrrec. Les mides, la fusta i el gravat es parlen abans de començar.</p>
+        <a class="text-link" href="#contact" data-contact="whatsapp"><span data-i18n="collection.cta">Preguntar per una caixa</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="wrap process-grid">
+      <div class="process-media" data-reveal>
+        <div class="process-main">
+          <img src="assets/images/laser-machine.jpg" alt="Màquina de gravat làser al taller" loading="lazy" width="1280" height="960">
+          <span class="media-veil" aria-hidden="true"></span>
+        </div>
+        <div class="process-thumbs">
+          <figure class="process-thumb">
+            <span class="thumb-frame">
+              <img src="assets/images/lightburn.jpg" alt="Preparació del disseny al programari del làser" loading="lazy" width="960" height="1280">
+              <span class="media-veil" aria-hidden="true"></span>
+            </span>
+            <figcaption data-i18n="process.cap2">LightBurn · preparació del fitxer</figcaption>
+          </figure>
+          <figure class="process-thumb">
+            <span class="thumb-frame">
+              <img src="assets/images/laser-enclosure.jpg" alt="Cabina d'extracció del làser" loading="lazy" width="960" height="1280">
+              <span class="media-veil" aria-hidden="true"></span>
+            </span>
+            <figcaption data-i18n="process.cap3">Cabina d'extracció</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="process-copy" data-reveal>
+        <p class="eyebrow" data-i18n="process.eyebrow">02 — El procés</p>
+        <h2 data-i18n="process.title">De la idea a la fusta.</h2>
+        <p data-i18n="process.p1">Cada projecte comença amb una conversa: què hi vols guardar, per a qui és i què ha de dir. Després preparem el fitxer i el làser fa la resta.</p>
+        <p data-i18n="process.p2">El gravat no és una impressió: és la fusta la que canvia de to on passa la llum. Per això cada peça és única.</p>
+        <ol class="process-steps">
+          <li>
+            <span class="step-num">01</span>
+            <div><h3 data-i18n="process.step1">Parlem</h3><p data-i18n="process.step1d">M'expliques la idea, l'ús i el termini.</p></div>
+          </li>
+          <li>
+            <span class="step-num">02</span>
+            <div><h3 data-i18n="process.step2">Disseny</h3><p data-i18n="process.step2d">Preparo el disseny i te'l mostro abans de gravar.</p></div>
+          </li>
+          <li>
+            <span class="step-num">03</span>
+            <div><h3 data-i18n="process.step3">Gravat i acabat</h3><p data-i18n="process.step3d">El làser grava; jo llimo i acabo a mà.</p></div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="custom" id="custom">
+    <div class="wrap custom-grid">
+      <div class="custom-copy" data-reveal>
+        <p class="eyebrow" data-i18n="custom.eyebrow">03 — A mida</p>
+        <h2 data-i18n="custom.title">La teva caixa, la teva història.</h2>
+        <p data-i18n="custom.p">Un nom, una data, un mapa, un logo o una frase. Si ho pots imaginar, ho podem gravar.</p>
+        <div class="tags">
+          <span data-i18n="custom.tag1">Noms i dates</span>
+          <span data-i18n="custom.tag2">Mapes i coordenades</span>
+          <span data-i18n="custom.tag3">Logos i empreses</span>
+          <span data-i18n="custom.tag4">Dissenys propis</span>
+        </div>
+        <a class="btn" href="#contact" data-contact="whatsapp" data-i18n="custom.cta">Explica'm la idea</a>
+      </div>
+      <figure class="custom-visual" data-reveal>
+        <img src="assets/images/custom-detail.jpg" alt="Caixa de fusta amb un escut gravat a mida" loading="lazy" width="900" height="830" data-i18n-alt="custom.alt">
+        <span class="media-veil" aria-hidden="true"></span>
+        <span class="custom-label" data-i18n="custom.label">Encàrrec 004 / gravat a mida</span>
+      </figure>
+    </div>
+  </section>
+
+  <section class="b2b">
+    <div class="wrap b2b-inner">
+      <img class="b2b-logo" src="assets/images/logo-lasercraft.jpg" alt="Laser Craft BCN" loading="lazy">
+      <div>
+        <p class="eyebrow" data-i18n="b2b.eyebrow">Per a empreses</p>
+        <h2 data-i18n="b2b.title">També fem QR per a menús i marxandatge.</h2>
+        <p data-i18n="b2b.p">Cubos QR, displays i regals corporatius per a restaurants, botigues i esdeveniments.</p>
+      </div>
+      <a class="btn btn-outline" href="#contact" data-contact="whatsapp" data-i18n="b2b.cta">Consultar projecte</a>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy" data-reveal>
+        <p class="eyebrow" data-i18n="contact.eyebrow">04 — Contacte</p>
+        <h2 data-i18n="contact.title">Parlem de la teva caixa.</h2>
+        <p data-i18n="contact.p">Explica'm què vols gravar, per a qui és i quan ho necessites. Et responc amb una proposta i un termini realista.</p>
+        <p class="contact-phone-label" data-i18n="contact.phoneLabel">Telèfon</p>
+        <a class="contact-phone" href="tel:+34600536146">+34 600 53 61 46</a>
+      </div>
+      <div class="contact-links" data-reveal>
+        <a href="#" data-contact="whatsapp"><span data-i18n="contact.whatsapp">WhatsApp</span><span aria-hidden="true">↗</span></a>
+        <a href="#" data-contact="instagram"><span data-i18n="contact.instagram">Instagram</span><span aria-hidden="true">↗</span></a>
+        <a href="#" data-contact="email"><span data-i18n="contact.email">Correu</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="wrap contact-foot">
+      <span data-i18n="contact.coords">Barcelona · Catalunya</span>
+      <span data-i18n="contact.response">Resposta personal</span>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <img src="assets/images/logo-lasercraft.jpg" alt="Laser Craft BCN" loading="lazy">
+      <div>
+        <strong>LASER CRAFT BCN</strong>
+        <small data-i18n="brand.tag">Caixes de fusta · Barcelona</small>
+      </div>
+    </div>
+    <nav class="footer-nav" aria-label="Peu" data-i18n-aria-label="footer.navAria">
+      <a href="#collection" data-i18n="nav.boxes">Caixes</a>
+      <a href="#process" data-i18n="nav.process">Procés</a>
+      <a href="#custom" data-i18n="nav.custom">A mida</a>
+      <a href="#contact" data-i18n="nav.contact">Contacte</a>
+    </nav>
+    <div class="footer-lang" role="group" aria-label="Idioma" data-i18n-aria-label="lang.label">
+      <button type="button" data-lang="ca">CA</button>
+      <button type="button" data-lang="es">ES</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 Laser Craft BCN</span>
+    <span data-i18n="footer.rights">Tots els drets reservats.</span>
+    <span data-i18n="footer.note">Fotografies del taller.</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  "use strict";
+
+  const CONTACT = {
+    whatsapp: "34600536146",
+    instagram: "",
+    email: ""
+  };
+
+  const T = {
+    ca: {
+      "meta.title": "Laser Craft BCN — Caixes de fusta gravades a làser a Barcelona",
+      "meta.description": "Caixes de fusta fetes a mida i gravades amb làser a Barcelona. Regals personalitzats, caixes temàtiques i encàrrecs per a empreses.",
+      "skip": "Salta al contingut",
+      "brand.tag": "Caixes de fusta · Barcelona",
+      "brand.aria": "Laser Craft BCN — inici",
+      "nav.aria": "Principal",
+      "nav.boxes": "Caixes",
+      "nav.process": "Procés",
+      "nav.custom": "A mida",
+      "nav.contact": "Contacte",
+      "nav.cta": "Encàrrec",
+      "lang.label": "Idioma",
+      "menu.label": "Menú",
+      "menu.close": "Tanca el menú",
+      "hero.eyebrow": "Taller de gravat làser · Barcelona",
+      "hero.title": "Fusta gravada <span class=\"accent\">amb llum.</span>",
+      "hero.lead": "Caixes de fusta fetes a mida, gravades amb làser i acabades a mà. Per regalar, guardar i recordar.",
+      "hero.cta1": "Veure les caixes",
+      "hero.cta2": "Encàrrec a mida",
+      "hero.meta1": "Gravat làser",
+      "hero.meta2": "Fusta massissa",
+      "hero.meta3": "Fet a Barcelona",
+      "hero.caption": "Caixa Dulces Momentos · pi gravat",
+      "hero.badge": "Fet a mà",
+      "hero.chip": "01 / DULCES MOMENTOS",
+      "hero.alt": "Caixa de fusta Dulces Momentos amb gravat floral",
+      "hero.foot": "Caixes fetes una a una.",
+      "ticker": "CAIXES A MIDA · GRAVAT LÀSER · REGALS · EMPRESES · BARCELONA ·",
+      "collection.eyebrow": "01 — La col·lecció",
+      "collection.title": "Caixes amb història",
+      "collection.intro": "Cada caixa es dissenya i es grava a partir d'una idea. Aquestes són algunes de les peces que han passat pel taller.",
+      "collection.note": "Totes les caixes es fan per encàrrec. Les mides, la fusta i el gravat es parlen abans de començar.",
+      "collection.cta": "Preguntar per una caixa",
+      "product.cta": "Consultar",
+      "product1.type": "Caixa de regal",
+      "product1.name": "Dulces Momentos",
+      "product1.desc": "Gravat floral, missatge personalitzat i interior buit per omplir de records.",
+      "product1.meta": "Pi · gravat làser",
+      "product1.tag": "Regal",
+      "product1.alt": "Caixa de fusta Dulces Momentos amb gravat floral",
+      "product1.aria": "Preguntar per la caixa Dulces Momentos",
+      "product2.type": "Caixa temàtica",
+      "product2.name": "Till the Death",
+      "product2.desc": "Runes, acabat fosc i una frase que no deixa indiferent.",
+      "product2.meta": "Fusta massissa · tint fosc",
+      "product2.tag": "A mida",
+      "product2.alt": "Caixa de fusta fosca amb runes i la inscripció Till the Death",
+      "product2.aria": "Preguntar per la caixa Till the Death",
+      "product3.type": "Caixa heràldica",
+      "product3.name": "Kingdom",
+      "product3.desc": "Escut, banner i gravat pausat. Una peça per a un regal especial.",
+      "product3.meta": "Fusta massissa · acabat fosc",
+      "product3.tag": "Encàrrec",
+      "product3.alt": "Caixa de fusta fosca amb escut i la paraula Kingdom",
+      "product3.aria": "Preguntar per la caixa Kingdom",
+      "process.eyebrow": "02 — El procés",
+      "process.title": "De la idea a la fusta.",
+      "process.p1": "Cada projecte comença amb una conversa: què hi vols guardar, per a qui és i què ha de dir. Després preparem el fitxer i el làser fa la resta.",
+      "process.p2": "El gravat no és una impressió: és la fusta la que canvia de to on passa la llum. Per això cada peça és única.",
+      "process.step1": "Parlem",
+      "process.step1d": "M'expliques la idea, l'ús i el termini.",
+      "process.step2": "Disseny",
+      "process.step2d": "Preparo el disseny i te'l mostro abans de gravar.",
+      "process.step3": "Gravat i acabat",
+      "process.step3d": "El làser grava; jo llimo i acabo a mà.",
+      "process.cap2": "LightBurn · preparació del fitxer",
+      "process.cap3": "Cabina d'extracció",
+      "custom.eyebrow": "03 — A mida",
+      "custom.title": "La teva caixa, la teva història.",
+      "custom.p": "Un nom, una data, un mapa, un logo o una frase. Si ho pots imaginar, ho podem gravar.",
+      "custom.tag1": "Noms i dates",
+      "custom.tag2": "Mapes i coordenades",
+      "custom.tag3": "Logos i empreses",
+      "custom.tag4": "Dissenys propis",
+      "custom.cta": "Explica'm la idea",
+      "custom.label": "Encàrrec 004 / gravat a mida",
+      "custom.alt": "Caixa de fusta amb un escut gravat a mida",
+      "b2b.eyebrow": "Per a empreses",
+      "b2b.title": "També fem QR per a menús i marxandatge.",
+      "b2b.p": "Cubs QR, displays i regals corporatius per a restaurants, botigues i esdeveniments.",
+      "b2b.cta": "Consultar projecte",
+      "contact.eyebrow": "04 — Contacte",
+      "contact.title": "Parlem de la teva caixa.",
+      "contact.p": "Explica'm què vols gravar, per a qui és i quan ho necessites. Et responc amb una proposta i un termini realista.",
+      "contact.phoneLabel": "Telèfon",
+      "contact.whatsapp": "WhatsApp",
+      "contact.instagram": "Instagram",
+      "contact.email": "Correu",
+      "contact.pending": "Contacte pendent de configurar.",
+      "contact.coords": "Barcelona · Catalunya",
+      "contact.response": "Resposta personal",
+      "footer.navAria": "Peu",
+      "footer.rights": "Tots els drets reservats.",
+      "footer.note": "Fotografies del taller."
+    },
+    es: {
+      "meta.title": "Laser Craft BCN — Cajas de madera grabadas a láser en Barcelona",
+      "meta.description": "Cajas de madera hechas a medida y grabadas con láser en Barcelona. Regalos personalizados, cajas temáticas y encargos para empresas.",
+      "skip": "Saltar al contenido",
+      "brand.tag": "Cajas de madera · Barcelona",
+      "brand.aria": "Laser Craft BCN — inicio",
+      "nav.aria": "Principal",
+      "nav.boxes": "Cajas",
+      "nav.process": "Proceso",
+      "nav.custom": "A medida",
+      "nav.contact": "Contacto",
+      "nav.cta": "Encargo",
+      "lang.label": "Idioma",
+      "menu.label": "Menú",
+      "menu.close": "Cerrar el menú",
+      "hero.eyebrow": "Taller de grabado láser · Barcelona",
+      "hero.title": "Madera grabada <span class=\"accent\">con luz.</span>",
+      "hero.lead": "Cajas de madera hechas a medida, grabadas con láser y acabadas a mano. Para regalar, guardar y recordar.",
+      "hero.cta1": "Ver las cajas",
+      "hero.cta2": "Encargo a medida",
+      "hero.meta1": "Grabado láser",
+      "hero.meta2": "Madera maciza",
+      "hero.meta3": "Hecho en Barcelona",
+      "hero.caption": "Caja Dulces Momentos · pino grabado",
+      "hero.badge": "Hecho a mano",
+      "hero.chip": "01 / DULCES MOMENTOS",
+      "hero.alt": "Caja de madera Dulces Momentos con grabado floral",
+      "hero.foot": "Cajas hechas una a una.",
+      "ticker": "CAJAS A MEDIDA · GRABADO LÁSER · REGALOS · EMPRESAS · BARCELONA ·",
+      "collection.eyebrow": "01 — La colección",
+      "collection.title": "Cajas con historia",
+      "collection.intro": "Cada caja se diseña y se graba a partir de una idea. Estas son algunas de las piezas que han pasado por el taller.",
+      "collection.note": "Todas las cajas se hacen por encargo. Las medidas, la madera y el grabado se acuerdan antes de empezar.",
+      "collection.cta": "Preguntar por una caja",
+      "product.cta": "Consultar",
+      "product1.type": "Caja de regalo",
+      "product1.name": "Dulces Momentos",
+      "product1.desc": "Grabado floral, mensaje personalizado e interior vacío para llenar de recuerdos.",
+      "product1.meta": "Pino · grabado láser",
+      "product1.tag": "Regalo",
+      "product1.alt": "Caja de madera Dulces Momentos con grabado floral",
+      "product1.aria": "Preguntar por la caja Dulces Momentos",
+      "product2.type": "Caja temática",
+      "product2.name": "Till the Death",
+      "product2.desc": "Runas, acabado oscuro y una frase que no deja indiferente.",
+      "product2.meta": "Madera maciza · tinte oscuro",
+      "product2.tag": "A medida",
+      "product2.alt": "Caja de madera oscura con runas y la inscripción Till the Death",
+      "product2.aria": "Preguntar por la caja Till the Death",
+      "product3.type": "Caja heráldica",
+      "product3.name": "Kingdom",
+      "product3.desc": "Escudo, banner y grabado pausado. Una pieza para un regalo especial.",
+      "product3.meta": "Madera maciza · acabado oscuro",
+      "product3.tag": "Encargo",
+      "product3.alt": "Caja de madera oscura con escudo y la palabra Kingdom",
+      "product3.aria": "Preguntar por la caja Kingdom",
+      "process.eyebrow": "02 — El proceso",
+      "process.title": "De la idea a la madera.",
+      "process.p1": "Cada proyecto empieza con una conversación: qué quieres guardar, para quién es y qué debe decir. Después preparamos el archivo y el láser hace el resto.",
+      "process.p2": "El grabado no es una impresión: es la madera la que cambia de tono donde pasa la luz. Por eso cada pieza es única.",
+      "process.step1": "Hablemos",
+      "process.step1d": "Me cuentas la idea, el uso y el plazo.",
+      "process.step2": "Diseño",
+      "process.step2d": "Preparo el diseño y te lo muestro antes de grabar.",
+      "process.step3": "Grabado y acabado",
+      "process.step3d": "El láser graba; yo lijo y acabo a mano.",
+      "process.cap2": "LightBurn · preparación del archivo",
+      "process.cap3": "Cabina de extracción",
+      "custom.eyebrow": "03 — A medida",
+      "custom.title": "Tu caja, tu historia.",
+      "custom.p": "Un nombre, una fecha, un mapa, un logo o una frase. Si lo puedes imaginar, lo podemos grabar.",
+      "custom.tag1": "Nombres y fechas",
+      "custom.tag2": "Mapas y coordenadas",
+      "custom.tag3": "Logos y empresas",
+      "custom.tag4": "Diseños propios",
+      "custom.cta": "Cuéntame la idea",
+      "custom.label": "Encargo 004 / grabado a medida",
+      "custom.alt": "Caja de madera con un escudo grabado a medida",
+      "b2b.eyebrow": "Para empresas",
+      "b2b.title": "También hacemos QR para menús y merchandising.",
+      "b2b.p": "Cubos QR, displays y regalos corporativos para restaurantes, tiendas y eventos.",
+      "b2b.cta": "Consultar proyecto",
+      "contact.eyebrow": "04 — Contacto",
+      "contact.title": "Hablemos de tu caja.",
+      "contact.p": "Cuéntame qué quieres grabar, para quién es y cuándo lo necesitas. Te respondo con una propuesta y un plazo realista.",
+      "contact.phoneLabel": "Teléfono",
+      "contact.whatsapp": "WhatsApp",
+      "contact.instagram": "Instagram",
+      "contact.email": "Correo",
+      "contact.pending": "Contacto pendiente de configurar.",
+      "contact.coords": "Barcelona · Cataluña",
+      "contact.response": "Respuesta personal",
+      "footer.navAria": "Pie",
+      "footer.rights": "Todos los derechos reservados.",
+      "footer.note": "Fotografías del taller."
+    },
+    en: {
+      "meta.title": "Laser Craft BCN — Laser-engraved wooden boxes in Barcelona",
+      "meta.description": "Custom wooden boxes, laser-engraved and hand-finished in Barcelona. Personalised gifts, themed boxes and commissions for businesses.",
+      "skip": "Skip to content",
+      "brand.tag": "Wooden boxes · Barcelona",
+      "brand.aria": "Laser Craft BCN — home",
+      "nav.aria": "Main",
+      "nav.boxes": "Boxes",
+      "nav.process": "Process",
+      "nav.custom": "Custom",
+      "nav.contact": "Contact",
+      "nav.cta": "Commission",
+      "lang.label": "Language",
+      "menu.label": "Menu",
+      "menu.close": "Close menu",
+      "hero.eyebrow": "Laser engraving workshop · Barcelona",
+      "hero.title": "Wood engraved <span class=\"accent\">with light.</span>",
+      "hero.lead": "Custom wooden boxes, laser-engraved and hand-finished. Made to give, keep and remember.",
+      "hero.cta1": "See the boxes",
+      "hero.cta2": "Custom order",
+      "hero.meta1": "Laser engraving",
+      "hero.meta2": "Solid wood",
+      "hero.meta3": "Made in Barcelona",
+      "hero.caption": "Dulces Momentos box · engraved pine",
+      "hero.badge": "Handmade",
+      "hero.chip": "01 / DULCES MOMENTOS",
+      "hero.alt": "Dulces Momentos wooden box with floral engraving",
+      "hero.foot": "Boxes made one at a time.",
+      "ticker": "CUSTOM BOXES · LASER ENGRAVING · GIFTS · BUSINESS · BARCELONA ·",
+      "collection.eyebrow": "01 — The collection",
+      "collection.title": "Boxes with a story",
+      "collection.intro": "Each box is designed and engraved from an idea. These are some of the pieces that have passed through the workshop.",
+      "collection.note": "All boxes are made to order. Dimensions, wood and engraving are agreed before we start.",
+      "collection.cta": "Ask about a box",
+      "product.cta": "Ask",
+      "product1.type": "Gift box",
+      "product1.name": "Dulces Momentos",
+      "product1.desc": "Floral engraving, personalised message and an empty interior ready to fill with keepsakes.",
+      "product1.meta": "Pine · laser engraved",
+      "product1.tag": "Gift",
+      "product1.alt": "Dulces Momentos wooden box with floral engraving",
+      "product1.aria": "Ask about the Dulces Momentos box",
+      "product2.type": "Themed box",
+      "product2.name": "Till the Death",
+      "product2.desc": "Runes, a dark finish and a line that leaves no one indifferent.",
+      "product2.meta": "Solid wood · dark stain",
+      "product2.tag": "Custom",
+      "product2.alt": "Dark wooden box with runes and the words Till the Death",
+      "product2.aria": "Ask about the Till the Death box",
+      "product3.type": "Heraldic box",
+      "product3.name": "Kingdom",
+      "product3.desc": "Crest, banner and slow engraving. A piece for a special gift.",
+      "product3.meta": "Solid wood · dark finish",
+      "product3.tag": "Commission",
+      "product3.alt": "Dark wooden box with a crest and the word Kingdom",
+      "product3.aria": "Ask about the Kingdom box",
+      "process.eyebrow": "02 — The process",
+      "process.title": "From idea to wood.",
+      "process.p1": "Every project starts with a conversation: what you want to keep, who it is for and what it should say. Then we prepare the file and the laser does the rest.",
+      "process.p2": "Engraving is not printing: the wood itself changes tone where the light passes. That is why every piece is unique.",
+      "process.step1": "We talk",
+      "process.step1d": "Tell me the idea, the use and the deadline.",
+      "process.step2": "Design",
+      "process.step2d": "I prepare the design and show it to you before engraving.",
+      "process.step3": "Engraving and finish",
+      "process.step3d": "The laser engraves; I sand and finish by hand.",
+      "process.cap2": "LightBurn · file preparation",
+      "process.cap3": "Extraction enclosure",
+      "custom.eyebrow": "03 — Custom",
+      "custom.title": "Your box, your story.",
+      "custom.p": "A name, a date, a map, a logo or a line. If you can imagine it, we can engrave it.",
+      "custom.tag1": "Names and dates",
+      "custom.tag2": "Maps and coordinates",
+      "custom.tag3": "Logos and businesses",
+      "custom.tag4": "Your own designs",
+      "custom.cta": "Tell me the idea",
+      "custom.label": "Commission 004 / custom engraving",
+      "custom.alt": "Wooden box with a custom engraved crest",
+      "b2b.eyebrow": "For business",
+      "b2b.title": "We also make QR menus and merchandise.",
+      "b2b.p": "QR cubes, displays and corporate gifts for restaurants, shops and events.",
+      "b2b.cta": "Discuss a project",
+      "contact.eyebrow": "04 — Contact",
+      "contact.title": "Let's talk about your box.",
+      "contact.p": "Tell me what you want to engrave, who it is for and when you need it. I'll reply with a proposal and a realistic lead time.",
+      "contact.phoneLabel": "Phone",
+      "contact.whatsapp": "WhatsApp",
+      "contact.instagram": "Instagram",
+      "contact.email": "Email",
+      "contact.pending": "Contact details to be configured.",
+      "contact.coords": "Barcelona · Catalonia",
+      "contact.response": "A personal reply",
+      "footer.navAria": "Footer",
+      "footer.rights": "All rights reserved.",
+      "footer.note": "Workshop photography."
+    }
+  };
+
+  let currentLang = "ca";
+  const menuToggle = document.querySelector(".menu-toggle");
+  const nav = document.getElementById("nav");
+  let menuOpen = false;
+
+  function saveLang(lang){
+    try { localStorage.setItem("lasercraft-lang", lang); } catch (e) {}
+  }
+  function getSavedLang(){
+    try { return localStorage.getItem("lasercraft-lang"); } catch (e) { return null; }
+  }
+
+  function setMenu(open){
+    menuOpen = open;
+    if(!menuToggle || !nav) return;
+    nav.classList.toggle("is-open", open);
+    document.body.classList.toggle("menu-open", open);
+    menuToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    menuToggle.setAttribute("aria-label", open ? T[currentLang]["menu.close"] : T[currentLang]["menu.label"]);
+  }
+
+  function setLang(lang){
+    if(!T[lang]) lang = "ca";
+    currentLang = lang;
+    const t = T[lang];
+    document.documentElement.lang = lang;
+
+    document.querySelectorAll("[data-i18n]").forEach(el => {
+      const key = el.getAttribute("data-i18n");
+      if(t[key] !== undefined) el.textContent = t[key];
+    });
+    document.querySelectorAll("[data-i18n-html]").forEach(el => {
+      const key = el.getAttribute("data-i18n-html");
+      if(t[key] !== undefined) el.innerHTML = t[key];
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(el => {
+      const key = el.getAttribute("data-i18n-alt");
+      if(t[key] !== undefined) el.setAttribute("alt", t[key]);
+    });
+    document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
+      const key = el.getAttribute("data-i18n-aria-label");
+      if(t[key] !== undefined) el.setAttribute("aria-label", t[key]);
+    });
+
+    document.title = t["meta.title"];
+    const meta = document.querySelector('meta[name="description"]');
+    if(meta) meta.setAttribute("content", t["meta.description"]);
+
+    document.querySelectorAll("[data-lang]").forEach(btn => {
+      const active = btn.getAttribute("data-lang") === lang;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-pressed", active ? "true" : "false");
+    });
+
+    if(menuToggle) menuToggle.setAttribute("aria-label", menuOpen ? t["menu.close"] : t["menu.label"]);
+    saveLang(lang);
+  }
+
+  document.querySelectorAll("[data-lang]").forEach(btn => {
+    btn.addEventListener("click", () => setLang(btn.getAttribute("data-lang")));
+  });
+
+  if(menuToggle){
+    menuToggle.addEventListener("click", () => setMenu(!menuOpen));
+    document.addEventListener("keydown", e => {
+      if(e.key === "Escape" && menuOpen) setMenu(false);
+    });
+  }
+  if(nav) nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => setMenu(false)));
+
+  function contactUrl(type){
+    const value = (CONTACT[type] || "").trim();
+    if(!value) return "";
+    if(type === "whatsapp") return "https://wa.me/" + value.replace(/\D/g, "");
+    if(type === "instagram") return "https://instagram.com/" + value.replace(/^@/, "");
+    if(type === "email") return "mailto:" + value;
+    return "";
+  }
+
+  const toast = document.getElementById("toast");
+  let toastTimer;
+  function showToast(message){
+    if(!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 4200);
+  }
+
+  document.querySelectorAll("[data-contact]").forEach(el => {
+    el.addEventListener("click", e => {
+      const type = el.getAttribute("data-contact");
+      const url = contactUrl(type);
+      if(!url){
+        showToast(T[currentLang]["contact.pending"]);
+        if(el.getAttribute("href") === "#") e.preventDefault();
+        return;
+      }
+      e.preventDefault();
+      if(type === "email") window.location.href = url;
+      else window.open(url, "_blank", "noopener");
+    });
+  });
+
+  const revealEls = document.querySelectorAll("[data-reveal]");
+  if("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){ entry.target.classList.add("is-visible"); io.unobserve(entry.target); }
+      });
+    }, {threshold:.12, rootMargin:"0px 0px -8% 0px"});
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add("is-visible"));
+  }
+
+  const header = document.querySelector(".site-header");
+  function onScroll(){ if(header) header.classList.toggle("is-scrolled", window.scrollY > 12); }
+  onScroll();
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  const saved = getSavedLang();
+  const browserLang = (navigator.language || "ca").toLowerCase();
+  const initial = saved || (browserLang.startsWith("es") ? "es" : browserLang.startsWith("en") ? "en" : "ca");
+  setLang(initial);
+
+  window.LCB = { setLang, getLang: () => currentLang, translations: T };
+})();
+</script>
+</body>
+</html>
