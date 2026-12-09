@@ -18,7 +18,9 @@ start "" "C:\Users\Acer\projects\laser-craft-bcn\index.html"
 - Телефон и WhatsApp: **+34 600 53 61 46** (`34600536146`).
 - Логотип: вырезан из скриншота профиля (`assets/images/logo-lasercraft.jpg`).
 - Фото: реальные снимки мастерской; временные названия изделий — «Dulces Momentos», «Till the Death», «Kingdom».
-- Форма заказа не нужна: все кнопки ведут в WhatsApp.
+- Форма заказа не нужна: все кнопки ведут в WhatsApp, сообщение предзаполнено на языке страницы.
+- Email: **denisxe1977@gmail.com** — кнопка «Correu» и поле `email` в schema.org.
+- SEO-минимум: `robots.txt` и SVG-фавикон `assets/images/favicon.svg` (JPG-лого остаётся запасным).
 
 ## Что заменить перед публикацией
 
@@ -28,11 +30,11 @@ start "" "C:\Users\Acer\projects\laser-craft-bcn\index.html"
 const CONTACT = {
   whatsapp: "34600536146",
   instagram: "",  // ник без @
-  email: ""       // например "hola@lasercraftbcn.com"
+  email: "denisxe1977@gmail.com"
 };
 ```
 
-Пока Instagram и email пустые, их кнопки показывают «Contacte pendent de configurar».
+Email уже прописан (и в `CONTACT`, и в schema.org). Пока Instagram пуст, его кнопка показывает «Contacte pendent de configurar».
 
 2. **Логотип.** Лучше прислать исходник PNG/SVG с прозрачным фоном. Сейчас стоит кроп с телефона:
    на тёмном фоне выглядит нормально, но для печати/крупного баннера не хватит разрешения.
