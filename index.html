@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"Laser Craft BCN","url":"https://egorbasist-hub.github.io/laser-craft-bcn/","image":"https://egorbasist-hub.github.io/laser-craft-bcn/assets/images/box-dulces.jpg","description":"Caixes de fusta personalitzades i gravades amb làser a Barcelona.","telephone":"+34600536146","email":"denisxe1977@gmail.com","sameAs":["https://instagram.com/lasercraftbcn"],"areaServed":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"Laser Craft BCN","url":"https://egorbasist-hub.github.io/laser-craft-bcn/","image":"https://egorbasist-hub.github.io/laser-craft-bcn/assets/images/box-dulces.jpg","description":"Caixes de fusta personalitzades i gravades amb làser a Barcelona.","telephone":"+34600536146","email":"denisxe1977@gmail.com","sameAs":["https://www.tiktok.com/@lasercraftbcn"],"areaServed":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}
 </script>
 <script>document.documentElement.classList.add('js');</script>
 <style>
@@ -736,7 +736,7 @@
       </div>
       <div class="contact-links" data-reveal>
         <a href="#" data-contact="whatsapp"><span data-i18n="contact.whatsapp">WhatsApp</span><span aria-hidden="true">↗</span></a>
-        <a href="#" data-contact="instagram"><span data-i18n="contact.instagram">Instagram</span><span aria-hidden="true">↗</span></a>
+        <a href="#" data-contact="tiktok"><span data-i18n="contact.tiktok">TikTok</span><span aria-hidden="true">↗</span></a>
         <a href="#" data-contact="email"><span data-i18n="contact.email">Correu</span><span aria-hidden="true">↗</span></a>
       </div>
     </div>
@@ -783,7 +783,8 @@
 
   const CONTACT = {
     whatsapp: "34600536146",
-    instagram: "lasercraftbcn",
+    instagram: "",
+    tiktok: "https://www.tiktok.com/@lasercraftbcn",
     email: "denisxe1977@gmail.com"
   };
 
@@ -885,7 +886,7 @@
       "contact.p": "Explica'm què vols gravar, per a qui és i quan ho necessites. Et responc amb una proposta i un termini realista.",
       "contact.phoneLabel": "Telèfon",
       "contact.whatsapp": "WhatsApp",
-      "contact.instagram": "Instagram",
+      "contact.tiktok": "TikTok",
       "contact.email": "Correu",
       "contact.pending": "Contacte pendent de configurar.",
       "contact.waText": "Hola! Us escric des del web de Laser Craft BCN. M'agradaria fer una consulta sobre una caixa de fusta gravada.",
@@ -992,7 +993,7 @@
       "contact.p": "Cuéntame qué quieres grabar, para quién es y cuándo lo necesitas. Te respondo con una propuesta y un plazo realista.",
       "contact.phoneLabel": "Teléfono",
       "contact.whatsapp": "WhatsApp",
-      "contact.instagram": "Instagram",
+      "contact.tiktok": "TikTok",
       "contact.email": "Correo",
       "contact.pending": "Contacto pendiente de configurar.",
       "contact.waText": "¡Hola! Os escribo desde la web de Laser Craft BCN. Me gustaría hacer una consulta sobre una caja de madera grabada.",
@@ -1099,7 +1100,7 @@
       "contact.p": "Tell me what you want to engrave, who it is for and when you need it. I'll reply with a proposal and a realistic lead time.",
       "contact.phoneLabel": "Phone",
       "contact.whatsapp": "WhatsApp",
-      "contact.instagram": "Instagram",
+      "contact.tiktok": "TikTok",
       "contact.email": "Email",
       "contact.pending": "Contact details to be configured.",
       "contact.waText": "Hi! I'm writing from the Laser Craft BCN website. I'd like to ask about an engraved wooden box.",
@@ -1189,6 +1190,7 @@
       return "https://wa.me/" + value.replace(/\D/g, "") + (msg ? "?text=" + encodeURIComponent(msg) : "");
     }
     if(type === "instagram") return "https://instagram.com/" + value.replace(/^@/, "");
+    if(type === "tiktok") return value;
     if(type === "email") return "mailto:" + value;
     return "";
   }
