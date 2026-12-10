@@ -34,7 +34,7 @@ const CONTACT = {
 };
 ```
 
-Email уже прописан (и в `CONTACT`, и в schema.org). Пока Instagram пуст, его кнопка показывает «Contacte pendent de configurar».
+Email и Instagram заданы в `CONTACT` и schema.org. Кнопки ведут на `mailto:` и `instagram.com/lasercraftbcn`.
 
 2. **Логотип.** Лучше прислать исходник PNG/SVG с прозрачным фоном. Сейчас стоит кроп с телефона:
    на тёмном фоне выглядит нормально, но для печати/крупного баннера не хватит разрешения.
