@@ -226,6 +226,9 @@
   .box-foot a{color:var(--cyan);text-decoration:none;white-space:nowrap}
   .boxes-foot{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-top:clamp(44px,6vw,70px);padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem}
   .boxes-foot p{max-width:56ch}
+  .finishes{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+  .finishes li{padding:8px 10px;border:1px solid var(--line);font-family:var(--mono);font-size:.53rem;line-height:1.4;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+  .finishes li.is-new{border-color:rgba(91,231,255,.45);color:var(--cyan)}
 
   /* Featured card */
   .box-card--wide{grid-column:1/-1;display:grid;grid-template-columns:.8fr 1.2fr;align-items:stretch;margin-top:6px}
@@ -628,6 +631,12 @@
         </article>
       </div>
 
+      <ul class="finishes" data-reveal>
+        <li class="is-new" data-i18n="finish.natural">Contraplacat natural · només vernís cirera</li>
+        <li data-i18n="finish.dark">MDF · tint cirera fosc</li>
+        <li data-i18n="finish.engrave">Gravat a la tapa o dins la caixa</li>
+      </ul>
+
       <div class="boxes-foot" data-reveal>
         <p data-i18n="collection.note">Totes les caixes es fan per encàrrec. Les mides, la fusta i el gravat es parlen abans de començar.</p>
         <a class="text-link" href="#contact" data-contact="whatsapp"><span data-i18n="collection.cta">Preguntar per una caixa</span><span aria-hidden="true">↗</span></a>
@@ -812,6 +821,9 @@
       "collection.title": "Caixes amb història",
       "collection.intro": "Cada caixa es dissenya i es grava a partir d'una idea. Aquestes són algunes de les peces que han passat pel taller.",
       "collection.note": "Totes les caixes es fan per encàrrec. Les mides, la fusta i el gravat es parlen abans de començar.",
+      "finish.natural": "Contraplacat natural · només vernís cirera",
+      "finish.dark": "MDF · tint cirera fosc",
+      "finish.engrave": "Gravat a la tapa o dins la caixa",
       "collection.cta": "Preguntar per una caixa",
       "product.cta": "Consultar",
       "product1.type": "Caixa de regal",
@@ -916,6 +928,9 @@
       "collection.title": "Cajas con historia",
       "collection.intro": "Cada caja se diseña y se graba a partir de una idea. Estas son algunas de las piezas que han pasado por el taller.",
       "collection.note": "Todas las cajas se hacen por encargo. Las medidas, la madera y el grabado se acuerdan antes de empezar.",
+      "finish.natural": "Contrachapado natural · solo barniz cereza",
+      "finish.dark": "MDF · tinte cereza oscuro",
+      "finish.engrave": "Grabado en la tapa o dentro de la caja",
       "collection.cta": "Preguntar por una caja",
       "product.cta": "Consultar",
       "product1.type": "Caja de regalo",
@@ -1020,6 +1035,9 @@
       "collection.title": "Boxes with a story",
       "collection.intro": "Each box is designed and engraved from an idea. These are some of the pieces that have passed through the workshop.",
       "collection.note": "All boxes are made to order. Dimensions, wood and engraving are agreed before we start.",
+      "finish.natural": "Natural plywood · cherry varnish only",
+      "finish.dark": "MDF · dark cherry stain",
+      "finish.engrave": "Lid or inside engraving",
       "collection.cta": "Ask about a box",
       "product.cta": "Ask",
       "product1.type": "Gift box",
