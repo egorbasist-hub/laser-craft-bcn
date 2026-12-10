@@ -30,12 +30,13 @@ start "" "C:\Users\Acer\projects\laser-craft-bcn\index.html"
 ```js
 const CONTACT = {
   whatsapp: "34600536146",
-  instagram: "",  // ник без @
+  instagram: "",
+  tiktok: "https://www.tiktok.com/@lasercraftbcn",
   email: "denisxe1977@gmail.com"
 };
 ```
 
-Email и Instagram заданы в `CONTACT` и schema.org. Кнопки ведут на `mailto:` и `instagram.com/lasercraftbcn`.
+Email и TikTok заданы в `CONTACT` и schema.org. Кнопки ведут на `mailto:` и `tiktok.com/@lasercraftbcn`; Instagram отключён (пустая строка — кнопка не показывается).
 
 2. **Логотип.** Сайт использует векторный знак `assets/images/logo-mark.svg` — изометричная коробка с лазерным лучом и деревянным штрихом; фавикон — упрощённая версия того же знака. Альтернативный вариант — `docs/logo-mark-b.svg` (шкатулка с полосой света). Старый JPG-кроп остался запасным.
 
