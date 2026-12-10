@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Laser Craft BCN">
+  <defs>
+    <linearGradient id="woodTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9A46B"/>
+      <stop offset="1" stop-color="#A9743F"/>
+    </linearGradient>
+    <radialGradient id="sparkGlow">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset=".4" stop-color="#5BE7FF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#5BE7FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="#0B0C0D"/>
+  <path d="M64 22 99 42 64 62 29 42Z" fill="url(#woodTop)" opacity=".22"/>
+  <g fill="none" stroke="#5BE7FF" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M64 22 99 42 64 62 29 42 64 22Z"/>
+    <path d="M29 42v38l35 20 35-20V42"/>
+    <path d="M64 62v38"/>
+  </g>
+  <path d="M78 70v20" stroke="#C8945A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M110 12 74 52" stroke="#5BE7FF" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>
+  <circle cx="74" cy="52" r="10" fill="url(#sparkGlow)"/>
+  <circle cx="74" cy="52" r="2.8" fill="#F2FDFF"/>
+</svg>
