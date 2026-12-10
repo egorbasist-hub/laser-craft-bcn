@@ -238,6 +238,8 @@
   .box-card--wide h3{font-size:clamp(1.7rem,2.6vw,2.5rem)}
   .box-card--wide .box-desc{min-height:0;max-width:46ch}
   .box-card--wide .box-foot{margin-top:22px;max-width:46ch}
+  .box-card--wide.is-crop .box-media img,
+  .box-card--wide.is-crop:hover .box-media img{transform:scale(2.1);transform-origin:50% 40%}
   @media (max-width:760px){
     .box-card--wide{grid-template-columns:1fr}
     .box-card--wide .box-media{border-right:0;border-bottom:1px solid var(--line)}
@@ -617,6 +619,21 @@
             <div class="box-foot"><span data-i18n="product3.meta">MDF · acabat fosc · des de 36 €</span><a href="#contact" data-contact="whatsapp" data-i18n="product.cta">Consultar</a></div>
           </div>
         </article>
+
+        <article class="box-card box-card--wide is-crop" data-reveal>
+          <a class="box-media" href="#contact" data-contact="whatsapp" aria-label="Preguntar per la peça Welcome to the Ranch" data-i18n-aria-label="product5.aria">
+            <img src="assets/images/work-ranch.jpg" alt="Portagots de fusta amb una calavera de bou gravada" loading="lazy" width="960" height="1280" data-i18n-alt="product5.alt">
+            <span class="media-veil" aria-hidden="true"></span>
+            <span class="box-tag" data-i18n="product5.tag">Encàrrec</span>
+            <span class="box-index">04</span>
+          </a>
+          <div class="box-body">
+            <p class="box-type" data-i18n="product5.type">Peça d'encàrrec</p>
+            <h3 data-i18n="product5.name">Welcome to the Ranch</h3>
+            <p class="box-desc" data-i18n="product5.desc">Portagots amb calavera de bou gravada: disseny western fet a mida.</p>
+            <div class="box-foot"><span data-i18n="product5.meta">MDF · gravat làser · des de 24 €</span><a href="#contact" data-contact="whatsapp" data-i18n="product.cta">Consultar</a></div>
+          </div>
+        </article>
       </div>
 
       <ul class="finishes" data-reveal>
@@ -845,6 +862,13 @@
       "product4.tag": "Encàrrec",
       "product4.alt": "Suport de fusta amb un escut heràldic gravat",
       "product4.aria": "Preguntar per la peça heràldica",
+      "product5.type": "Peça d'encàrrec",
+      "product5.name": "Welcome to the Ranch",
+      "product5.desc": "Portagots amb calavera de bou gravada: disseny western fet a mida.",
+      "product5.meta": "MDF · gravat làser · des de 24 €",
+      "product5.tag": "Encàrrec",
+      "product5.alt": "Portagots de fusta amb una calavera de bou gravada",
+      "product5.aria": "Preguntar per la peça Welcome to the Ranch",
       "process.eyebrow": "02 — El procés",
       "process.title": "De la idea a la fusta.",
       "process.p1": "Cada projecte comença amb una conversa: què hi vols guardar, per a qui és i què ha de dir. Després preparem el fitxer i el làser fa la resta.",
